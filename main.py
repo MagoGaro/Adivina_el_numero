@@ -21,7 +21,7 @@ while control and cont < intentos_max:
         n = int(n)
         
         if n >= 1 and n <= 50:
-            cont+=1
+            cont+=1 #es opcional ponerlo aca o dentro de cada intento
             if n > NUMERO_SECRETO:
                 print("El numero secreto es MENOR")
                 #cont+=1
@@ -36,5 +36,5 @@ while control and cont < intentos_max:
     else:
         print("En este juego solo se aceptan numeros enteros positivos")
 
-if cont == intentos_max and control:
+if cont == intentos_max and control: #ajustar la condicion dependiendo donde este el cont
     print(f"Perdistes... el numero secreto era... {NUMERO_SECRETO}")
